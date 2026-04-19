@@ -55,7 +55,7 @@ cd path/to/cloned/kernel/tree/sunny-mod
 
 Execute the command:
 ```bash
-sed -i 's/TGI=1/TGI=0/' kramel.sh.
+sed -i 's/TGI=1/TGI=0/' kramel.sh
 ```
 
 Execute the build script:
