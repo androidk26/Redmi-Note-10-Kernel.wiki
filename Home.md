@@ -34,7 +34,7 @@ This subsections aims at downloading and building the kernel from source. Not ap
 Run the following command to clone the source locally.
 
 ```bash
-git clone --depth 1 https://github.com/androidk26/Redmi-Note-10-Kernel.git sunny-mod -b kernelsu-next-susfs
+git clone -b kernelsu-next-susfs --depth 1 --recurse-submodules --shallow-submodules https://github.com/androidk26/Redmi-Note-10-Kernel.git sunny-mod
 ```
 ### Workflow and modifications (optional)
 > [!NOTE]
@@ -95,12 +95,14 @@ Requirements:
 > ```
 
 In this guide, we are using Magiskboot from Magisk-v*.apk. [Download here](https://github.com/topjohnwu/Magisk/releases/latest)
+
 ### Magiskboot setup
+
 1. Change the file extension **.apk** of Magisk-v*.apk file to **.zip** and extract **libmagiskboot.so**
 > [!NOTE]
 > Note that you should use a compatible **libmagiskboot.so** inside magisk depending on your system ARM:
 
-for Linux distro and WSL2:
+for Linux distro and WSL2
 > ```txt
 > /lib/x86_64/libmagiskboot.so`
 > ```
